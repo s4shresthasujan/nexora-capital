@@ -292,30 +292,7 @@ The backend will use a `.env` file for configuration such as:
 
 A `.env.example` file will document the required variables without exposing actual secrets.
 
-## 10. Project Development Roadmap
-
-The project is being developed in phases.
-
-| Phase  | Description                                              |
-| ------ | -------------------------------------------------------- |
-| Day 1  | Requirements, planning, architecture and database design |
-| Day 2  | UI/UX design and wireframes                              |
-| Day 3  | Frontend foundation and public website                   |
-| Day 4  | Investor dashboard frontend                              |
-| Day 5  | Backend and database setup                               |
-| Day 6  | Authentication and authorization                         |
-| Day 7  | Investment product management                            |
-| Day 8  | Portfolio and holdings engine                            |
-| Day 9  | Simulated transaction lifecycle                          |
-| Day 10 | Admin dashboard                                          |
-| Day 11 | Reports and notifications                                |
-| Day 12 | AI educational assistant                                 |
-| Day 13 | AI portfolio analysis                                    |
-| Day 14 | Testing and security                                     |
-| Day 15 | Deployment                                               |
-| Day 16 | Final documentation and polishing                        |
-
-## 11. Design System
+## 10. Design System
 
 Nexora Capital follows a premium financial brand identity.
 
@@ -337,7 +314,7 @@ Nexora Capital follows a premium financial brand identity.
 
 The design emphasizes simplicity, readability, consistency, and responsiveness.
 
-## 12. Current Development Status
+## 11. Current Development Status
 
 The project is currently under active development.
 
@@ -367,7 +344,7 @@ Upcoming:
 - Investor dashboard.
 - Backend and database integration.
 
-## 13. Future Improvements
+## 12. Future Improvements
 
 Potential future enhancements include:
 
@@ -380,7 +357,7 @@ Potential future enhancements include:
 
 Any real financial services or transactions would require appropriate legal and regulatory authorization before implementation.
 
-## 14. License
+## 13. License
 
 This project is currently developed for educational and portfolio demonstration purposes.
 
